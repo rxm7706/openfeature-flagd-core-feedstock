@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/o/openfeature-flagd-core/openfeature_flagd_core-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/o/openfeature-flagd-core/openfeature_flagd_core-${{ version }}.tar.gz
   sha256: b416396949ee766f791ade3c5880fb15407b774349ee13b72f5e76ccfe932ca8
 
 build:
@@ -21,7 +21,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - uv-build >=0.9.0,<0.10.0
+    - uv-build ~=0.9.0
   run:
     - python >=${{ python_min }}
     - openfeature-flagd-api <2,>=1.0.0
